@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>陈文相 · 学期作品集 | 2026</title>
+  <meta name="description" content="陈文相 2026 学期作品集 — 期末作业、AIGC 作品、综合实践、创新创意与平时作业，分门别类呈现一学期的影像创作。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 顶部导航 -->
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#home">
+      <span class="brand-mark">文</span>
+      <span class="brand-text">陈文相 <em>作品集</em></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#featured">精选</a>
+      <a href="#works">作品</a>
+      <a href="#about">关于</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- 首屏 -->
+  <section class="hero" id="home">
+    <video class="hero-bg" id="heroBg" autoplay muted loop playsinline preload="metadata"></video>
+    <div class="hero-shade"></div>
+    <div class="hero-grain"></div>
+    <div class="hero-inner">
+      <div class="hero-eyebrow"><span class="line"></span> 2026 · 学期作品集 <span class="line"></span></div>
+      <h1 class="hero-title">
+        <span class="hero-cn">光影为笔</span>
+        <span class="hero-sub-en">A SEMESTER IN FRAMES</span>
+      </h1>
+      <p class="hero-desc">从麦积山的一场秋雨，到苏州城的万千气象。<br>这里收录我一学期里用镜头与 AI 写下的影像笔记。</p>
+      <div class="hero-actions">
+        <a href="#featured" class="btn btn-primary">浏览精选作品 <span>↓</span></a>
+        <a href="#works" class="btn btn-ghost">查看全部</a>
+      </div>
+    </div>
+    <div class="hero-scroll"><span>向下滚动</span><div class="scroll-line"></div></div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="stats">
+    <div class="stats-inner">
+      <div class="stat"><span class="stat-num" data-count="5">0</span><span class="stat-label">作品类别</span></div>
+      <div class="stat"><span class="stat-num" data-count="15">0</span><span class="stat-label">独立作品</span></div>
+      <div class="stat"><span class="stat-num" data-count="22">0</span><span class="stat-label">影像片段</span></div>
+      <div class="stat"><span class="stat-num" data-count="2">0</span><span class="stat-label">竞赛奖项</span></div>
+    </div>
+  </section>
+
+  <!-- 精选作品 -->
+  <section class="section featured" id="featured">
+    <div class="section-head">
+      <div class="section-kicker">FEATURED · 01</div>
+      <h2 class="section-title">精选作品</h2>
+      <p class="section-intro">四个最具代表性的创作，从 AIGC 历史剧情到非遗 IP 设计。</p>
+    </div>
+    <div class="featured-grid" id="featuredGrid"></div>
+  </section>
+
+  <!-- 全部作品 -->
+  <section class="section works" id="works">
+    <div class="section-head">
+      <div class="section-kicker">ARCHIVE · 02</div>
+      <h2 class="section-title">作品档案</h2>
+      <p class="section-intro">按类别浏览本学期全部创作。点击任意作品查看详情、观看影片或下载设计文档。</p>
+    </div>
+
+    <div class="filter-bar" id="filterBar">
+      <div class="filter-tabs" id="filterTabs"></div>
+      <div class="filter-meta"><span id="resultCount">—</span> 件作品</div>
+    </div>
+
+    <div class="works-grid" id="worksGrid"></div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="section about" id="about">
+    <div class="about-inner">
+      <div class="about-left">
+        <div class="section-kicker">ABOUT · 03</div>
+        <h2 class="section-title">关于创作者</h2>
+        <div class="about-portrait">
+          <div class="portrait-mark">文</div>
+          <div class="portrait-ring"></div>
+        </div>
+      </div>
+      <div class="about-right">
+        <p class="about-lead">陈文相，新闻学专业 2025 级学生，一个沉迷于把文字、史料与想象变成影像的人。</p>
+        <p>这一学期，我在非线编辑的课堂上从字幕条、字体动效这些基础练起，一路做到城市宣传片、AIGC 历史短片与非遗 IP 设计。我逐渐相信：技术只是笔，真正决定画面温度的，是考据的耐心、结构的克制和一次次「只改一个变量」的反复。</p>
+        <p>这个网站把一学期的作业分门别类地收拢起来——既是给自己的阶段小结，也是一份可以持续更新的创作档案。</p>
+        <div class="about-tags">
+          <span>影像剪辑</span><span>AIGC 创作</span><span>内容策划</span><span>IP 设计</span><span>调色</span>
+        </div>
+        <div class="about-contact">
+          <div class="contact-item"><span class="contact-k">学号</span><span class="contact-v">P251012151</span></div>
+          <div class="contact-item"><span class="contact-k">班级</span><span class="contact-v">2025 级新闻学（1）班</span></div>
+          <div class="contact-item"><span class="contact-k">院校</span><span class="contact-v">西北民族大学 · 新闻传播学院</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">文</span>
+        <div><div class="footer-name">陈文相 · 学期作品集</div><div class="footer-sub">A Semester in Frames · 2026</div></div>
+      </div>
+      <div class="footer-note">「拾起光影，也拾起时间。」</div>
+      <a href="#home" class="back-top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <!-- 作品详情弹窗 -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close aria-label="关闭">×</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- 图片灯箱 -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" data-lb-close aria-label="关闭">×</button>
+    <button class="lb-nav lb-prev" data-lb-prev aria-label="上一张">‹</button>
+    <img id="lbImg" src="" alt="">
+    <button class="lb-nav lb-next" data-lb-next aria-label="下一张">›</button>
+    <div class="lb-cap" id="lbCap"></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

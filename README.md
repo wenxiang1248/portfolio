@@ -4,7 +4,9 @@
 
 2026 学期作品集网站，收录一学期 5 大类 15 件作品。
 
-**在线预览：https://wenxiang1248.github.io/portfolio/**
+**在线访问（主入口）：https://wenxiang1248.github.io/**
+
+备用地址：https://wenxiang1248.github.io/portfolio/
 
 ## 内容
 
